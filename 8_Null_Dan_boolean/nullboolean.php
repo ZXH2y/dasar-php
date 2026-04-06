@@ -9,7 +9,7 @@
 
   echo $hasil;
 
-
+// boolean adalah tipe data yang hanya memiliki dua nilai yaitu true dan false
 $isLogin = true;
 
 if($isLogin){
