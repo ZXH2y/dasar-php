@@ -16,15 +16,7 @@
         move_uploaded_file($tmp_file, $folder);
         echo "Upload berhasil! file tersimpan di: " . $folder;
     };
-
-
-
-
-
 ?>
-
-
-
 
 <!DOCTYPE html>
 <html lang="en">
